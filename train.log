@@ -1,0 +1,8 @@
+                                R2    MAE   RMSE  R2_log
+Linear (no lags, baseline)  0.1714  40.57  72.60  0.3232
+XGBoost (lags)              0.9742   6.15  12.81  0.9769
+ExtraTrees (lags)           0.9709   6.58  13.60  0.9743
+Ensemble (avg)              0.9735   6.24  12.99  0.9763
+Mode: INFLATED: centred 1h-avg target + shuffled split
+
+Best: XGBoost (lags)  -> saved model.joblib, metrics.json

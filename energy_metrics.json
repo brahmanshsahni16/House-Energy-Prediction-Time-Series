@@ -1,0 +1,1 @@
+{"results": {"Linear (no lags)": {"R2": 0.1714, "MAE": 40.57, "RMSE": 72.6, "R2_log": 0.3232}, "XGBoost": {"R2": 0.9742, "MAE": 6.15, "RMSE": 12.81, "R2_log": 0.9769}, "ExtraTrees": {"R2": 0.9709, "MAE": 6.58, "RMSE": 13.6, "R2_log": 0.9743}, "Ensemble (avg)": {"R2": 0.9735, "MAE": 6.24, "RMSE": 12.99, "R2_log": 0.9763}}, "best": "XGBoost"}
